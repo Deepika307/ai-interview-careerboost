@@ -1,6 +1,6 @@
-# AI Interview Copilot
+# AI Interview CareerBoost
 
-`AI Interview Copilot` is a 1-day MVP for a resume-ready LLM project. It simulates an adaptive mock interviewer that analyzes a candidate's resume against a job description, asks HR and technical questions, adjusts difficulty based on response quality, stores interview memory, and generates targeted feedback.
+`AI Interview CareerBoost` is a 1-day MVP for a resume-ready LLM project. It simulates an adaptive mock interviewer that analyzes a candidate's resume against a job description, asks HR and technical questions, adjusts difficulty based on response quality, stores interview memory, and generates targeted feedback.
 
 ## Why this is strong for a resume
 
@@ -62,10 +62,6 @@ npm run dev
 ```
 
 The frontend expects the backend at `http://localhost:8000`.
-
-## Resume Bullet
-
-Developed an AI-powered interview copilot using a modular LLM-ready architecture with resume/job-description analysis, adaptive technical and HR interview generation, conversational memory, dynamic difficulty adjustment, and real-time feedback reporting across a Next.js and FastAPI stack.
 
 ## How to extend this into a true GenAI system
 
